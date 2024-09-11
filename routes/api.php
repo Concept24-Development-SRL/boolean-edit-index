@@ -14,4 +14,4 @@ use Illuminate\Support\Facades\Route;
 |
 */
 
-Route::post('/update', 'Concept24\BooleanEditIndex\Http\Controllers\BooleanEditIndexController@update');
+Route::post('/update/{resource}', 'Concept24\BooleanEditIndex\Http\Controllers\BooleanEditIndexController@update');
