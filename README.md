@@ -2,4 +2,4 @@
 
 
 ## C24CMS
-### Nova field - Boolean Edit
+### Nova - Field Boolean Edit
