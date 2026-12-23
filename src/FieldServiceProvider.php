@@ -3,9 +3,9 @@
 namespace Concept24\BooleanEditIndex;
 
 use Illuminate\Support\Facades\Route;
-use Laravel\Nova\Nova;
-use Laravel\Nova\Events\ServingNova;
 use Illuminate\Support\ServiceProvider;
+use Laravel\Nova\Events\ServingNova;
+use Laravel\Nova\Nova;
 
 class FieldServiceProvider extends ServiceProvider
 {
@@ -16,7 +16,7 @@ class FieldServiceProvider extends ServiceProvider
      */
     public function boot()
     {
-        $this->app->booted(function(){
+        $this->app->booted(function () {
             $this->routes();
         });
 
@@ -28,11 +28,11 @@ class FieldServiceProvider extends ServiceProvider
 
     protected function routes()
     {
-        if ($this->app->routesAreCached()){
+        if ($this->app->routesAreCached()) {
             return;
         }
 
-        Route::middleware(['nova'])
+        Route::middleware(['nova:api'])
             ->prefix('concept24/boolean-edit-index')
             ->group(__DIR__.'/../routes/api.php');
 

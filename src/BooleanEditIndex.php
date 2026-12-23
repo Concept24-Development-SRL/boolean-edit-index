@@ -2,9 +2,8 @@
 
 namespace Concept24\BooleanEditIndex;
 
-use Laravel\Nova\Fields\Field;
-use Laravel\Nova\Http\Requests\NovaRequest;
 use Config;
+use Laravel\Nova\Fields\Field;
 
 class BooleanEditIndex extends Field
 {
@@ -15,7 +14,7 @@ class BooleanEditIndex extends Field
      */
     public $component = 'boolean-edit-index';
 
-    protected function resolveAttribute($resource, $attribute)
+    protected function resolveAttribute($resource, string $attribute): mixed
     {
         $this->setResourceId(data_get($resource, $resource->getKeyName()));
 
