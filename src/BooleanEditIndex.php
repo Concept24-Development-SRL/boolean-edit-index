@@ -14,7 +14,7 @@ class BooleanEditIndex extends Field
      */
     public $component = 'boolean-edit-index';
 
-    protected function resolveAttribute($resource, string $attribute): mixed
+    protected function resolveAttribute($resource, $attribute): mixed
     {
         $this->setResourceId(data_get($resource, $resource->getKeyName()));
 
